@@ -6,16 +6,15 @@ Processes:
  -Update you data
  -Remove roles
 Apps:
- IdM-Admin
- Request roles (ModelUser?)
- Review Assignments
- Approval
- MyIdentity
- (Massupload)
+ -IdM-Admin
+ -Request roles (ModelUser?)
+ -Review Assignments
+ -Approval
+ -MyIdentity
+ -(Massupload)
 
 
 Architecture: 
-
 Bootstrap UI
 Java Class, that recieves the calls
 IdM Runtime
